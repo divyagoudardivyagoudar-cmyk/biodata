@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects & Certifications | Divya R Goudar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar container">
+    <a class="logo" href="index.html">Divya<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a class="active" href="projects.html">Projects</a></li>
+      <li><a href="biodata.html">Bio-data</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container page-main">
+  <div class="page-title">
+    <p class="eyebrow">MY WORK & LEARNING</p>
+    <h1>Projects & Certifications</h1>
+    <p>Explore my academic projects and professional credentials.</p>
+  </div>
+
+  <!-- Project Filtering Buttons -->
+  <div class="filter-buttons" style="display: flex; gap: 10px; justify-content: center; margin-bottom: 30px; flex-wrap: wrap;">
+    <button class="btn btn-outline filter-btn active" data-filter="all">All</button>
+    <button class="btn btn-outline filter-btn" data-filter="academic">Academic Projects</button>
+    <button class="btn btn-outline filter-btn" data-filter="database">Database & AI</button>
+  </div>
+
+  <div class="card-grid">
+    <article class="content-card project-card" data-category="academic">
+      <span class="card-kicker">ACADEMIC PROJECT</span>
+      <h2>FreshTrack</h2>
+      <p>A smart household grocery inventory and expiry management web application. It helps users record grocery items, track quantities and identify items that are nearing expiry.</p>
+      <div class="tag-list">
+        <span>Web Application</span>
+        <span>Inventory</span>
+        <span>Expiry Alerts</span>
+      </div>
+    </article>
+
+    <article class="content-card project-card" data-category="database">
+      <span class="card-kicker">ACADEMIC PROJECT</span>
+      <h2>AI Clinical Transcription</h2>
+      <p>A project focused on using AI-related techniques to support the conversion of clinical speech or audio into written text with accurate processing.</p>
+      <div class="tag-list">
+        <span>AI</span>
+        <span>Transcription</span>
+        <span>Speech Processing</span>
+      </div>
+    </article>
+
+    <article class="content-card project-card" data-category="database">
+      <span class="card-kicker">ACADEMIC PROJECT</span>
+      <h2>DBMS Project</h2>
+      <p>A database management project demonstrating relational data organization, structured queries, and robust database design concepts.</p>
+      <div class="tag-list">
+        <span>DBMS</span>
+        <span>Database</span>
+        <span>SQL</span>
+      </div>
+    </article>
+  </div>
+
+  <section class="content-card top-gap">
+    <h2>Certifications</h2>
+    <ul class="clean-list">
+      <li><strong>Infosys Springboard</strong> — Professional learning & technical certifications</li>
+      <li><strong>HackerRank</strong> — Programming proficiency & problem-solving badges</li>
+    </ul>
+    <p class="note">Verified course titles and continuous learning certificates.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© <span class="year"></span> Divya R Goudar · Personal Portfolio</p>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
